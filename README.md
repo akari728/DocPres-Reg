@@ -1,6 +1,6 @@
 # DocPres-Reg プロンプト集
 
-論文「規制文書からのスライド自動生成：忠実性と網羅性の観点から」の実験で使用したプロンプトを掲載します．実行時の入力はプレースホルダーに置き換え，補足の言い回しと重複する列挙を整えています．
+論文「規制文書からのスライド自動生成：忠実性と網羅性の観点から」の実験で使用したプロンプトを掲載します．
 
 ## スライド生成
 
@@ -13,7 +13,6 @@
     - [スライド本文の生成＋RegPrompt](prompts/docpres-reg/slide-text-generation.txt)
   - [図表の割当（Qwen3-VL-Reranker-2B）](prompts/docpres-reg/figure-assignment.txt)
 
-  論文の第3.2節では，階層要約と本文生成で規制情報の保持を促す指示をRegPromptとして説明しています．実験では5つのテキスト生成プロンプトの冒頭に「規制文書向け注意」を置きました．この掲載版では，各工程の作業説明の後に置いています．
 
 - **GPT-Cons**
   - [スライド生成](prompts/gpt-cons/slide-generation.txt)
@@ -28,8 +27,6 @@
 
 - **商用ツール（Gemini Notebook・Gamma）**
   - [スライド生成](prompts/commercial/slide-generation.txt)
-
-DocPres-JAとDocPres-Regのスライド本文の生成では，APIの出力形式に `bullets`（文字列1〜7件）を指定する設定も使いました．
 
 ## 評価
 
